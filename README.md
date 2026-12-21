@@ -34,3 +34,6 @@ Cache results, do not poll more than a few times a day, and respect each company
 ## Support
 
 Free and MIT licensed. If it saved you time: https://buymeacoffee.com/wikssq
+
+## Hiring signals (company mode)
+`hiring_signals.py` ranks companies by net change in open roles since the last run, using the actor's `outputMode: "companies"`. Schedule it weekly. See the write-up for the recipe.
