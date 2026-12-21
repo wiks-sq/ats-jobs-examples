@@ -25,7 +25,22 @@ The slug is the part of the careers URL after the ATS domain (`boards.greenhouse
 
 ## The hard part is the company list, not the code
 
-Finding which companies use which ATS is the real work. If you want a ready, verified directory of 3,000+ European boards (about 44,000 open jobs), normalised into one schema, de-duplicated, with an "only new since last run" mode and country filter, there is a hosted version on Apify: [Europe ATS Jobs Feed](https://apify.com/wikssq/europe-ats-jobs-feed?fpr=github-examples). It is pay per result, and you can also call it from n8n, Make, Zapier or an MCP client.
+Finding which companies use which ATS is the real work. If you want a ready, verified directory of 8,000+ European boards, normalised into one schema, de-duplicated, with an "only new since last run" mode and country filter, there is a hosted version on Apify: [Europe ATS Jobs Feed](https://apify.com/wikssq/europe-ats-jobs-feed?fpr=github-examples). It is pay per result, and you can also call it from n8n, Make, Zapier or an MCP client.
+
+## Ready-made examples (no code)
+
+Pre-filled runs of the hosted feed, each with its input and output fields:
+
+- [Personio jobs in Germany](https://apify.com/wikssq/europe-ats-jobs-feed/examples/personio-jobs-germany)
+- [Teamtailor jobs in Sweden](https://apify.com/wikssq/europe-ats-jobs-feed/examples/teamtailor-jobs-sweden)
+- [Recruitee jobs in the Netherlands](https://apify.com/wikssq/europe-ats-jobs-feed/examples/recruitee-jobs-netherlands)
+- [Software developer jobs in Finland](https://apify.com/wikssq/europe-ats-jobs-feed/examples/software-developer-jobs-finland)
+- [Remote jobs at European companies](https://apify.com/wikssq/europe-ats-jobs-feed/examples/remote-jobs-europe)
+- [Daily feed of new jobs in the Nordics](https://apify.com/wikssq/europe-ats-jobs-feed/examples/daily-new-jobs-nordics)
+- [Which German companies are hiring now (one row per company)](https://apify.com/wikssq/europe-ats-jobs-feed/examples/hiring-signals-german-companies)
+- [Greenhouse, Lever and Ashby jobs in the UK](https://apify.com/wikssq/europe-ats-jobs-feed/examples/greenhouse-lever-jobs-uk)
+- [Sales jobs in Germany, Austria and Switzerland](https://apify.com/wikssq/europe-ats-jobs-feed/examples/sales-jobs-dach)
+- [SmartRecruiters and Workable jobs in France](https://apify.com/wikssq/europe-ats-jobs-feed/examples/smartrecruiters-jobs-france)
 
 ## Be polite
 
