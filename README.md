@@ -1,0 +1,36 @@
+# ats-jobs-examples
+
+Pull every open job from a company career board using the **public job-board APIs** of Greenhouse, Lever, Ashby, Recruitee, Personio, SmartRecruiters and Teamtailor. One standard-library Python file, no API keys.
+
+```bash
+python3 ats_jobs.py greenhouse:wolt lever:palantir ashby:ramp recruitee:bunq personio:personio
+```
+
+One JSON line per job: `ats, company, title, location, url, posted`.
+
+## Endpoints used
+
+| ATS | Endpoint |
+|---|---|
+| Greenhouse | `https://boards-api.greenhouse.io/v1/boards/{slug}/jobs` |
+| Lever | `https://api.lever.co/v0/postings/{slug}?mode=json` |
+| Ashby | `https://api.ashbyhq.com/posting-api/job-board/{slug}` |
+| Recruitee | `https://{slug}.recruitee.com/api/offers/` |
+| Personio | `https://{slug}.jobs.personio.de/xml` |
+| SmartRecruiters | `https://api.smartrecruiters.com/v1/companies/{slug}/postings` |
+| Workable | `https://apply.workable.com/api/v1/widget/accounts/{slug}` |
+| Teamtailor | `https://{slug}.teamtailor.com/jobs.rss` |
+
+The slug is the part of the careers URL after the ATS domain (`boards.greenhouse.io/wolt` -> `wolt`).
+
+## The hard part is the company list, not the code
+
+Finding which companies use which ATS is the real work. If you want a ready, verified directory of 3,000+ European boards (about 44,000 open jobs), normalised into one schema, de-duplicated, with an "only new since last run" mode and country filter, there is a hosted version on Apify: [Europe ATS Jobs Feed](https://apify.com/wikssq/europe-ats-jobs-feed?fpr=github-examples). It is pay per result, and you can also call it from n8n, Make, Zapier or an MCP client.
+
+## Be polite
+
+Cache results, do not poll more than a few times a day, and respect each company's terms for how you use the data.
+
+## Support
+
+Free and MIT licensed. If it saved you time: https://buymeacoffee.com/wikssq
