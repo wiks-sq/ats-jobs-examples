@@ -29,7 +29,7 @@ Finding which companies use which ATS is the real work. If you want a ready, ver
 
 ## Free company lists
 
-- [`data/teamtailor-sweden.csv`](data/teamtailor-sweden.csv): 439 Teamtailor career sites with open roles in Sweden (3,900+ roles), checked 2026-12-21. Columns: company, slug, JSON feed URL, RSS URL, open roles in Sweden, open roles total. Counts came from the first 100 items of each feed, so a `100` means "100 or more". CC0: use it however you like.
+- [`data/teamtailor-sweden.csv`](data/teamtailor-sweden.csv): 1,225 Teamtailor career sites with open roles in Sweden (about 10,900 roles), checked 2026-12-21/22. Columns: company, slug, JSON feed URL, RSS URL, open roles in Sweden, open roles total, and for the 150 biggest an approximate count of Platsbanken (JobTech JobSearch API) ads under the same employer name, handy for de-duplication tests. Counts come from the first 100 items of each feed, so `100` means "100 or more". CC0: use it however you like.
 
 ## Ready-made examples (no code)
 
