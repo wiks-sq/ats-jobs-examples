@@ -8,6 +8,8 @@ python3 ats_jobs.py greenhouse:wolt lever:palantir ashby:ramp recruitee:bunq per
 
 One JSON line per job: `ats, company, title, location, url, posted`.
 
+Using the hosted data instead: [Job posting API for Europe: curl and Python examples](job-posting-api-europe.md) (free sample, MCP, paid feed).
+
 ## Endpoints used
 
 | ATS | Endpoint |
