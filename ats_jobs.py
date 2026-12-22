@@ -38,9 +38,15 @@ def smartrecruiters(slug):
         yield dict(title=j["name"], location=", ".join(x for x in (l.get("city"), l.get("country")) if x), url=f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", posted=j.get("releasedDate"))
 
 def teamtailor(slug):
-    root = ET.fromstring(get(f"https://{slug}.teamtailor.com/jobs.rss"))
-    for it in root.iter("item"):
-        yield dict(title=it.findtext("title"), location=None, url=it.findtext("link"), posted=it.findtext("pubDate"))
+    # jobs.rss stops at 100 items with no paging; the JSON Feed at /jobs.json pages through all of them.
+    url = f"https://{slug}.teamtailor.com/jobs.json?per_page=100"
+    while url:
+        feed = json.loads(get(url))
+        for it in feed.get("items", []):
+            places = [p.get("address") or {} for p in ((it.get("_jobposting") or {}).get("jobLocation") or [])]
+            loc = "; ".join(", ".join(x for x in (a.get("addressLocality"), a.get("addressCountry")) if x) for a in places) or None
+            yield dict(title=it.get("title"), location=loc, url=it.get("url"), posted=it.get("date_published"))
+        url = feed.get("next_url")
 
 ADAPTERS = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, recruitee=recruitee, personio=personio, smartrecruiters=smartrecruiters, teamtailor=teamtailor)
 
