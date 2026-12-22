@@ -19,13 +19,17 @@ One JSON line per job: `ats, company, title, location, url, posted`.
 | Personio | `https://{slug}.jobs.personio.de/xml` |
 | SmartRecruiters | `https://api.smartrecruiters.com/v1/companies/{slug}/postings` |
 | Workable | `https://apply.workable.com/api/v1/widget/accounts/{slug}` |
-| Teamtailor | `https://{slug}.teamtailor.com/jobs.rss` |
+| Teamtailor | `https://{slug}.teamtailor.com/jobs.json` (JSON Feed, paged via `next_url`; `jobs.rss` stops at 100 items) |
 
 The slug is the part of the careers URL after the ATS domain (`boards.greenhouse.io/wolt` -> `wolt`).
 
 ## The hard part is the company list, not the code
 
 Finding which companies use which ATS is the real work. If you want a ready, verified directory of 8,000+ European boards, normalised into one schema, de-duplicated, with an "only new since last run" mode and country filter, there is a hosted version on Apify: [Europe ATS Jobs Feed](https://apify.com/wikssq/europe-ats-jobs-feed?fpr=github-examples). It is pay per result, and you can also call it from n8n, Make, Zapier or an MCP client.
+
+## Free company lists
+
+- [`data/teamtailor-sweden.csv`](data/teamtailor-sweden.csv): 439 Teamtailor career sites with open roles in Sweden (3,900+ roles), checked 2026-12-21. Columns: company, slug, JSON feed URL, RSS URL, open roles in Sweden, open roles total. Counts came from the first 100 items of each feed, so a `100` means "100 or more". CC0: use it however you like.
 
 ## Ready-made examples (no code)
 
