@@ -46,6 +46,10 @@ Pre-filled runs of the hosted feed, each with its input and output fields:
 - [Sales jobs in Germany, Austria and Switzerland](https://apify.com/wikssq/europe-ats-jobs-feed/examples/sales-jobs-dach)
 - [SmartRecruiters and Workable jobs in France](https://apify.com/wikssq/europe-ats-jobs-feed/examples/smartrecruiters-jobs-france)
 
+## Nordic tech roles, checked by hand
+
+If you only want the result for Sweden, Norway, Denmark and Finland, there is a [weekly list of new tech roles with staffing agencies removed](https://hiring.marginnotes.me/nordic-tech/?ref=gh-ats-examples).
+
 ## Be polite
 
 Cache results, do not poll more than a few times a day, and respect each company's terms for how you use the data.
