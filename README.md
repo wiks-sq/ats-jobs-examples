@@ -52,3 +52,6 @@ Free and MIT licensed. If it saved you time: https://buymeacoffee.com/wikssq
 
 ## Hiring signals (company mode)
 `hiring_signals.py` ranks companies by net change in open roles since the last run, using the actor's `outputMode: "companies"`. Schedule it weekly. See the write-up for the recipe.
+
+## Hiring alerts (no code)
+Want new roles at your target companies in Slack or RSS without running anything? Free for 3 companies, no signup: https://hiring.marginnotes.me/alerts/ ([how-to](https://dev.to/jessesaarinen7/get-slack-alerts-when-target-accounts-post-new-roles-free-europe-3lk0)).
